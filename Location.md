@@ -28,4 +28,5 @@ However, location should be available if mobile is in the Device only mode (GPS-
 
 If the answer is NO, one of the solutions is to use `android.location.Location.get{Latitude,Longitude}`
 
+  * [GPSTracker in ProofMode](https://github.com/guardianproject/proofmode/blob/master/android-libproofmode/src/main/java/org/witness/proofmode/util/GPSTracker.java)
   * [Getting location offline](https://stackoverflow.com/questions/46906017/getting-location-offline)
