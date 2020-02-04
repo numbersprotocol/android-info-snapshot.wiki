@@ -18,11 +18,14 @@ In `Settings -> Security & location -> Location -> Mode`
 
 It seems that fused location provider API (deprecated by fused location provider client) fails to work w/o Internet:
 
-  * [Using Google play service can i get latest location in offline mode (FusedLocationProviderApi)](https://stackoverflow.com/questions/41157710/using-google-play-service-can-i-get-latest-location-in-offline-mode-fusedlocat)
-  * [FusedLocationProviderApi doesn't work without network location provider: use SettingsApi for checking and setting up user's configuration
-](https://coderwall.com/p/zvmefa/fusedlocationproviderapi-doesn-t-work-without-network-location-provider-use-settingsapi-for-checking-and-setting-up-user-s-configuration)
+  * [Using Google play service can i get latest location in offline mode (FusedLocationProviderApi)](https://stackoverflow.com/questions/41157710/using-google-play-service-can-i-get-latest-location-in-offline-mode-fusedlocat)  (StackOverflow)
+  * [FusedLocationProviderApi doesn't work without network location provider: use SettingsApi for checking and setting up user's configuration](https://coderwall.com/p/zvmefa/fusedlocationproviderapi-doesn-t-work-without-network-location-provider-use-settingsapi-for-checking-and-setting-up-user-s-configuration)
 
 However, location should be available if mobile is in the Device only mode (GPS-enabled):
 
   * [Fetch offline location using FusedLocationApi](https://stackoverflow.com/questions/34876349/fetch-offline-location-using-fusedlocationapi/34878867#34878867)
   * [mFusedLocationClient return null (Case : Device offline with GPS on)](https://stackoverflow.com/questions/47755739/mfusedlocationclient-return-null-case-device-offline-with-gps-on)
+
+If the answer is NO, one of the solutions is to use `android.location.Location.get{Latitude,Longitude}`
+
+  * [Getting location offline](https://stackoverflow.com/questions/46906017/getting-location-offline)
