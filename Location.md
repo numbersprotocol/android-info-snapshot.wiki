@@ -25,3 +25,4 @@ It seems that fused location provider API (deprecated by fused location provider
 However, location should be available if mobile is in the Device only mode (GPS-enabled):
 
   * [Fetch offline location using FusedLocationApi](https://stackoverflow.com/questions/34876349/fetch-offline-location-using-fusedlocationapi/34878867#34878867)
+  * [mFusedLocationClient return null (Case : Device offline with GPS on)](https://stackoverflow.com/questions/47755739/mfusedlocationclient-return-null-case-device-offline-with-gps-on)
