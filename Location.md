@@ -21,3 +21,7 @@ It seems that fused location provider API (deprecated by fused location provider
   * [Using Google play service can i get latest location in offline mode (FusedLocationProviderApi)](https://stackoverflow.com/questions/41157710/using-google-play-service-can-i-get-latest-location-in-offline-mode-fusedlocat)
   * [FusedLocationProviderApi doesn't work without network location provider: use SettingsApi for checking and setting up user's configuration
 ](https://coderwall.com/p/zvmefa/fusedlocationproviderapi-doesn-t-work-without-network-location-provider-use-settingsapi-for-checking-and-setting-up-user-s-configuration)
+
+However, location should be available if mobile is in the Device only mode (GPS-enabled):
+
+  * [Fetch offline location using FusedLocationApi](https://stackoverflow.com/questions/34876349/fetch-offline-location-using-fusedlocationapi/34878867#34878867)
