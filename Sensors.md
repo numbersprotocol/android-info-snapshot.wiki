@@ -1,3 +1,7 @@
+# Sensor HAL
+
+[`hardware/sensor.h`](https://android.googlesource.com/platform/hardware/libhardware/+/master/include/hardware/sensors.h) defines the sensor types.
+
 # Get Sensor List in Your Mobile
 
 Method 1: `adb shell dumpsys sensorservice`
